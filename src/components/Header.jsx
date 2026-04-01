@@ -7,7 +7,7 @@ const CONTACTS = [
   { label: "yourportfolio.com", href: "#" },
 ];
 
-const SUBTITLE = "Software Engineer · Full-Stack · GTA + Remote";
+const SUBTITLE = "Software Engineer · Full-Stack · Mississuaga, ON + Remote";
 const SCRAMBLE_CHARS = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789·+";
 
 export default function Header() {
