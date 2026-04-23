@@ -29,7 +29,7 @@ export default function App() {
           </div>
 
           {/* Paper card */}
-          <div className="bg-white dark:bg-zinc-900 border border-stone-200 dark:border-zinc-800 rounded-xl overflow-hidden shadow-sm dark:shadow-zinc-950/50">
+          <div className="bg-stone-100 dark:bg-zinc-900 border border-stone-200 dark:border-zinc-800 rounded-xl overflow-hidden shadow-sm dark:shadow-zinc-950/50">
             <Header />
             <About />
             <Experience />

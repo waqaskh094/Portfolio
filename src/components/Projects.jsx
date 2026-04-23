@@ -44,7 +44,7 @@ export default function Projects() {
 
   return (
     <div className="border-b border-stone-100 dark:border-zinc-800 animate-fadeUp [animation-delay:210ms]">
-      <div className="font-mono text-[9.5px] tracking-[3px] uppercase text-stone-300 dark:text-zinc-600 px-11 pt-6 pb-2.5 max-sm:px-6">
+      <div className="font-mono text-xl tracking-[3px] uppercase text-stone-300 dark:text-zinc-600 px-11 pt-6 pb-2.5 max-sm:px-6">
         Projects&nbsp;
         <span className="text-[8.5px] tracking-[1px] normal-case">· click to expand</span>
       </div>

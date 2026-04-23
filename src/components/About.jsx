@@ -8,7 +8,7 @@ const segments = [
   { text: " at Shad Consultant Inc., shipping real tools with measurable business impact. I build things that work — and learn by building, not watching.", bold: false },
 ];
 
-const SPEED = 28; // ms per character
+const SPEED = 28;
 
 export default function About() {
   const paraRef = useRef(null);
@@ -18,7 +18,6 @@ export default function About() {
     if (!para) return;
     para.innerHTML = "";
 
-    // Build one span/strong per segment
     const spanEls = segments.map(({ text, bold }) => {
       const el = document.createElement(bold ? "strong" : "span");
       el.textContent = "";
@@ -40,14 +39,14 @@ export default function About() {
   }, []);
 
   return (
-    <div className="border-b border-stone-100 dark:border-zinc-800 animate-fadeUp [animation-delay:70ms]">
-      <div className="font-mono text-[9.5px] tracking-[3px] uppercase text-stone-300 dark:text-zinc-600 px-11 pt-6 pb-2.5 max-sm:px-6">
+    <div className="border-b border-stone-200 dark:border-zinc-700 animate-fadeUp [animation-delay:70ms]">
+      <div className="font-mono text-xl tracking-[3px] uppercase text-stone-600 dark:text-zinc-400 px-11 pt-6 pb-2.5 max-sm:px-6">
         About
       </div>
       <div className="px-11 pb-8 max-sm:px-6">
         <p
           ref={paraRef}
-          className="text-sm text-stone-500 dark:text-zinc-400 leading-[1.8] max-w-[620px] [&_strong]:text-stone-800 [&_strong]:dark:text-zinc-200 [&_strong]:font-medium"
+          className="text-base text-stone-600 dark:text-zinc-300 leading-[1.85] max-w-[640px] [&_strong]:text-stone-900 [&_strong]:dark:text-zinc-50 [&_strong]:font-semibold"
         />
       </div>
     </div>

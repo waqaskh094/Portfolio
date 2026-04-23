@@ -4,10 +4,10 @@ const CONTACTS = [
   { label: "waqaskh094@gmail.com", href: "mailto:waqaskh094@gmail.com" },
   { label: "github.com/waqaskh094", href: "https://github.com/waqaskh094" },
   { label: "linkedin.com/in/waqaskh094", href: "https://www.linkedin.com/in/waqaskh094/" },
-  { label: "yourportfolio.com", href: "#" },
+  { label: "localhost51733.com", href: "#" },
 ];
 
-const SUBTITLE = "Software Engineer · Full-Stack · Mississuaga, ON + Remote";
+const SUBTITLE = "Software Engineer · Full-Stack · Mississauga, ON";
 const SCRAMBLE_CHARS = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789·+";
 
 export default function Header() {
@@ -91,7 +91,6 @@ export default function Header() {
 
   return (
     <>
-      {/* Keyframes injected once */}
       <style>{`
         @keyframes headerLetterUp {
           to { opacity: 1; transform: translateY(0); }
@@ -102,25 +101,25 @@ export default function Header() {
         }
       `}</style>
 
-      <div className="px-11 pt-11 pb-8 border-b border-stone-100 dark:border-zinc-800">
+      <div className="px-11 pt-11 pb-8 border-b border-stone-200 dark:border-zinc-700">
         <div className="grid grid-cols-[1fr_auto] gap-6 items-start max-sm:grid-cols-1">
 
           {/* Left */}
           <div>
             <h1
               ref={nameRef}
-              className="text-5xl font-bold tracking-tight leading-[1.05] text-stone-900 dark:text-zinc-50"
+              className="text-6xl max-sm:text-4xl font-bold tracking-tight leading-[1.05] text-stone-900 dark:text-zinc-50"
               style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
             />
 
             <div
               ref={subtitleRef}
-              className="font-mono text-[11px] tracking-[2.5px] uppercase text-stone-400 dark:text-zinc-500 mt-2 min-h-[1.2em]"
+              className="font-mono text-sm tracking-[2.5px] uppercase text-stone-600 dark:text-zinc-300 mt-2 min-h-[1.4em]"
             />
 
             <div
               ref={pillRef}
-              className="inline-flex items-center gap-2 mt-3 bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-400 font-mono text-[11.5px] font-medium px-3 py-1.5 rounded-full border border-emerald-200 dark:border-emerald-900/60"
+              className="inline-flex items-center gap-2 mt-3 bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-400 font-mono text-xs font-medium px-3 py-1.5 rounded-full border border-emerald-200 dark:border-emerald-900/60"
               style={{
                 opacity: 0,
                 transform: "scale(0.85)",
@@ -143,10 +142,10 @@ export default function Header() {
                 href={href}
                 target={href.startsWith("http") ? "_blank" : undefined}
                 rel="noreferrer"
-                className="font-mono text-[11px] text-stone-400 dark:text-zinc-500 flex items-center gap-1.5 hover:text-stone-700 dark:hover:text-zinc-200 transition-colors duration-150"
+                className="font-mono text-xs text-stone-500 dark:text-zinc-400 flex items-center gap-1.5 hover:text-stone-900 dark:hover:text-zinc-100 transition-colors duration-150"
                 style={{ opacity: 0 }}
               >
-                <span className="w-0.75 h-0.75 rounded-full bg-stone-300 dark:bg-zinc-600 shrink-0" />
+                <span className="w-1 h-1 rounded-full bg-stone-400 dark:bg-zinc-500 shrink-0" />
                 {label}
               </a>
             ))}
